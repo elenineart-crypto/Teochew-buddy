@@ -1,0 +1,176 @@
+/* 全局設定與清新背景 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e0f7fa 0%, #80deea 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #004d40;
+}
+
+/* 響應式主容器（手機全寬、電腦置中卡片） */
+.app-container {
+  width: 100%;
+  max-width: 480px;
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 30px 24px;
+  box-shadow: 0 12px 30px rgba(0, 150, 199, 0.15);
+  text-align: center;
+}
+
+/* 標題區 */
+header h1 {
+  color: #0096c7;
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #546e7a;
+  font-size: 1rem;
+  margin-bottom: 24px;
+}
+
+/* 主選單按鈕 */
+.menu-buttons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.btn {
+  flex: 1;
+  padding: 14px;
+  border: 2px solid #00b4d8;
+  background-color: #ffffff;
+  color: #0096c7;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn.active,
+.btn:hover {
+  background-color: #00b4d8;
+  color: #ffffff;
+}
+
+/* 學習與測驗卡片區 */
+.card {
+  background-color: #f0f9ff;
+  border-radius: 18px;
+  padding: 28px 20px;
+  border: 1px solid #caf0f8;
+}
+
+.hidden {
+  display: none;
+}
+
+.progress {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #0077b6;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 2.4rem;
+  color: #023e8a;
+  margin-bottom: 12px;
+}
+
+.meaning {
+  font-size: 1.2rem;
+  color: #37474f;
+  margin-bottom: 28px;
+}
+
+/* 上一個 / 下一個 控制按鈕 */
+.card-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.nav-btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background-color: #48cae4;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.nav-btn:hover {
+  background-color: #0096c7;
+}
+
+/* 測驗選項按鈕 */
+.options-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.option-btn {
+  padding: 14px;
+  border: 2px solid #90e0ef;
+  background-color: #ffffff;
+  color: #023e8a;
+  border-radius: 12px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.option-btn:hover {
+  background-color: #caf0f8;
+}
+
+.option-btn.correct {
+  background-color: #4caf50;
+  border-color: #4caf50;
+  color: white;
+}
+
+.option-btn.wrong {
+  background-color: #ef5350;
+  border-color: #ef5350;
+  color: white;
+}
+
+.feedback {
+  font-weight: 700;
+  margin-bottom: 16px;
+  min-height: 24px;
+}
+/* 潮州拼音 */
+.pinyin {
+  color: #0096c7;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
