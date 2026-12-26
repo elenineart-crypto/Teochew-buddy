@@ -1,0 +1,42 @@
+<link rel="stylesheet" href="style.css" />
+
+<div class="app-container">
+  <!-- 網頁標題區 -->
+  <header>
+    <h1>Teochew Buddy</h1>
+    <p>輕鬆學潮州話，每天進步一點點！</p>
+  </header>
+
+  <!-- 主選單按鈕 -->
+  <nav class="menu-buttons">
+    <button id="btn-learn" class="btn active">開始學習</button>
+    <button id="btn-quiz" class="btn">趣味測驗</button>
+  </nav>
+
+  <!-- 1. 學習區塊 -->
+  <main id="learn-section" class="card">
+    <div class="progress" id="card-progress">1 / 5</div>
+    <h2 id="word-chinese">你好</h2>
+    <p class="pinyin" id="word-pinyin">le2 ho2</p>
+    <p class="meaning" id="word-meaning">打招呼用語 (Hello)</p>
+
+    <div class="card-controls">
+      <button id="prev-word" class="nav-btn">上一個</button>
+      <button id="next-word" class="nav-btn">下一個</button>
+    </div>
+  </main>
+
+  <!-- 2. 測驗區塊（預設先隱藏） -->
+  <section id="quiz-section" class="card hidden">
+    <div class="progress" id="quiz-progress">問題 1 / 5</div>
+    <h2 id="quiz-question">「你好」是什麼意思？</h2>
+    <div id="quiz-options" class="options-grid">
+      <!-- 選項會由 JavaScript 自動產生 -->
+    </div>
+    <p id="quiz-feedback" class="feedback"></p>
+    <button id="next-quiz" class="nav-btn hidden">下一題</button>
+  </section>
+</div>
+
+<script src="script.js"></script>
+
