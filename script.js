@@ -4,7 +4,7 @@ const words = [
   { category: "日常問候", chinese: "你好（汝好）", pinyin: "le2 ho2", meaning: "打招呼用語 (Hello)", audio: "audio/你好.m4a" },
   { category: "日常問候", chinese: "早晨（早起好）", pinyin: "za2 ki2 ho2", meaning: "早上問候 (Good morning)", audio: "audio/早晨.m4a" },
   { category: "日常問候", chinese: "晚安（暗靜好）", pinyin: "am3 zên6 ho2", meaning: "晚上道別問候 (Good night)", audio: "audio/晚安.m4a" },
-  { category: "日常問候", chinese: "謝謝（多謝）", pinyin: "do1 sia7", meaning: "表達感謝 (Thank you)", audio: "audio/謝謝.m4a" },
+  { category: "日常問候", chinese: "謝謝（多謝）", pinyin: "do1 sia7", meaning: "表達感謝 (Thank you)", audio: "audio/多謝.m4a" },
   { category: "日常問候", chinese: "再見", pinyin: "zai3 gian3", meaning: "道別用語 (Goodbye)", audio: "audio/再見.m4a" },
   { category: "日常問候", chinese: "對不起（唔好意思）", pinyin: "m6 ho2 i3 su3", meaning: "表達歉意 (Sorry)", audio: "audio/對不起.m4a" },
 
